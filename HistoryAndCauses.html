@@ -1,0 +1,200 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>History and Causes of Climate Change</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ecfeff, #f0fdf4);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #065f46, #16a34a);
+  color: #fff;
+  padding: 70px 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+a.back-link {
+  display: inline-block;
+  margin: 25px;
+  color: #16a34a;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  background: linear-gradient(145deg, #ffffff, #f0fdf4);
+  box-shadow: 3px 3px 8px rgba(0,0,0,0.2), -3px -3px 8px rgba(255,255,255,0.7);
+  transition: all 0.3s;
+}
+
+a.back-link:hover {
+  color: #fff;
+  background: #16a34a;
+  box-shadow: 3px 3px 12px rgba(0,0,0,0.3), -3px -3px 12px rgba(255,255,255,0.5);
+}
+
+.container {
+  max-width: 950px;
+  margin: 50px auto;
+  padding: 35px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.container img {
+  width: 100%;
+  border-radius: 20px;
+  margin: 25px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* FADE-IN EFFECT */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.simple-btn {
+  background: #16a34a;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 10px 0;
+}
+.simple-btn:hover {
+  background: #065f46;
+}
+
+.caption {
+  display: none;
+  font-size: 1rem;
+  color: #065f46;
+  background: #ecfdf5;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 10px;
+  text-align: justify;
+}
+
+.container p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #1f2937;
+  text-align: justify;
+}
+
+.container p strong {
+  color: #16a34a;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #16a34a;
+  margin: 30px 0;
+  opacity: 0.5;
+}
+
+footer {
+  background: rgba(255,255,255,0.15);
+  color: #064e3b;
+  padding: 25px;
+  text-align: center;
+  margin-top: 50px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>History and Causes of Climate Change</h1>
+</header>
+
+<a href="Dashboard.html" class="back-link">← Back to Homepage</a>
+
+<div class="container">
+  <img src="History Causes/Pollution.png" alt="Causes of Climate Change">
+
+  <button class="simple-btn" onclick="toggleCaption()">Show Description</button>
+
+  <div class="caption" id="imgCaption">
+    This image illustrates the main human activities contributing to climate change,
+    including transportation emissions, deforestation, industrial processes, and pollution.
+  </div>
+
+  <p class="fade">
+    <strong>Transportation</strong> contributes significantly to climate change through the emission of carbon dioxide and other greenhouse gases from vehicles. The burning of fossil fuels in cars, buses, and trucks releases pollutants that trap heat in the atmosphere, leading to rising global temperatures and increased air pollution.
+  </p>
+
+  <hr class="fade">
+
+  <p class="fade">
+    <strong>Ozone Layer Depletion</strong> is caused by the release of chemicals such as chlorofluorocarbons (CFCs) into the atmosphere. These substances damage the ozone layer, which protects the Earth from harmful ultraviolet radiation. The weakening of this layer disrupts climate patterns and poses serious risks to ecosystems and human health.
+  </p>
+
+  <hr class="fade">
+
+  <p class="fade">
+    <strong>Deforestation</strong> accelerates climate change by reducing the number of trees that absorb carbon dioxide from the atmosphere. Large-scale clearing of forests for agriculture, urban development, and logging increases greenhouse gas concentrations, contributes to biodiversity loss, and alters natural climate regulation.
+  </p>
+
+  <hr class="fade">
+
+  <p class="fade">
+    <strong>Industrial Processes</strong> release large amounts of greenhouse gases through manufacturing, energy production, and waste generation. Factories and power plants emit pollutants that intensify the greenhouse effect, making industrial activity one of the leading drivers of global climate change.
+  </p>
+
+  <hr class="fade">
+
+  <p class="fade">
+    Understanding these human activities is essential for developing sustainable solutions, promoting environmental responsibility, and reducing the long-term impacts of climate change on future generations.
+  </p>
+</div>
+
+<footer>
+  &copy; 2025 Science, Technology, and Society Project
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+});
+faders.forEach(fade => observer.observe(fade));
+
+function toggleCaption() {
+  const cap = document.getElementById("imgCaption");
+  cap.style.display = cap.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Media, Climate Data, and Public Opinion</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ecfeff, #f0fdf4);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #065f46, #16a34a);
+  color: #fff;
+  padding: 70px 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+a.back-link {
+  display: inline-block;
+  margin: 25px;
+  color: #16a34a;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  background: linear-gradient(145deg, #ffffff, #f0fdf4);
+  box-shadow: 3px 3px 8px rgba(0,0,0,0.2), -3px -3px 8px rgba(255,255,255,0.7);
+  transition: all 0.3s;
+}
+
+a.back-link:hover {
+  color: #fff;
+  background: #16a34a;
+  box-shadow: 3px 3px 12px rgba(0,0,0,0.3), -3px -3px 12px rgba(255,255,255,0.5);
+}
+
+.container {
+  max-width: 950px;
+  margin: 50px auto;
+  padding: 35px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+.container img {
+  width: 100%;
+  border-radius: 20px;
+  margin: 25px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.simple-btn {
+  background: #16a34a;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 10px 0;
+}
+.simple-btn:hover {
+  background: #065f46;
+}
+
+.caption {
+  display: none;
+  font-size: 1rem;
+  color: #065f46;
+  background: #ecfdf5;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 10px;
+  text-align: justify;
+}
+
+.container p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #1f2937;
+  text-align: justify;
+}
+
+.container p strong {
+  color: #16a34a;
+}
+
+.container a.data-link {
+  color: #065f46;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #16a34a;
+  margin: 30px 0;
+  opacity: 0.5;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Media, Climate Data, and Public Opinion</h1>
+</header>
+
+<a href="Dashboard.html" class="back-link">← Back to Homepage</a>
+
+<div class="container">
+  <img src="Data/Data.png" alt="Climate Media and Data" class="fade">
+
+  <button class="simple-btn" onclick="toggleCaption()">Show Description</button>
+
+  <div class="caption" id="imgCaption">
+    This image shows how media reports, graphs, and climate datasets inform public understanding of global warming trends and climate change impacts.
+  </div>
+
+  <p class="fade">The climate data referenced here is sourced from <a href="https://www.carbonbrief.org/state-of-the-climate-2025-close-behind-2024-as-the-hottest-start-to-a-year/" target="_blank" class="data-link">Carbon Brief: State of the Climate 2025</a>.</p>
+
+  <p class="fade"><strong>Explanation of the data:</strong></p>
+
+  <p class="fade">The graph compares temperature records from five major scientific datasets—NASA (GISTEMP), Hadley/UEA (HadCRUT), NOAA, Berkeley Earth, and ERA5. Although each organization uses slightly different methods, the lines closely track each other, indicating strong agreement among scientists about global warming trends.</p>
+
+  <p class="fade">From 1970 to the mid-1990s, global temperatures gradually increased from about 0.2–0.4 °C above pre-industrial levels, with short-term fluctuations caused by natural climate variability. After the late 1990s, warming became more pronounced, consistently rising above 0.6–0.9 °C. Beginning around 2015, temperatures increased sharply, exceeding 1.0 °C, and several of the warmest years on record occurred after 2016.</p>
+
+  <p class="fade">By 2023–2024, global temperatures reached approximately 1.5–1.6 °C above pre-industrial levels, with 2025 to-date data indicating that record-breaking warmth is continuing. Temporary dips reflect natural events such as La Niña, but the long-term upward trend aligns with the effects of human-driven greenhouse gas emissions.</p>
+
+  <p class="fade"><strong>Overall interpretation:</strong> The data clearly demonstrates a long-term and accelerating warming trend since 1970. The consistency across multiple datasets strengthens the conclusion that recent climate change is real, global, and primarily human-caused.</p>
+
+  <p class="fade">Media plays an important role in shaping <strong>public opinion</strong> about climate change. News, documentaries, and social media use scientific data and visuals to inform or persuade the public.</p>
+
+  <hr class="fade">
+
+  <p class="fade">However, <strong>misinformation</strong> can also spread, making it important to distinguish <strong>facts</strong> from false claims.</p>
+
+  <hr class="fade">
+
+  <p class="fade">Understanding how media and data influence opinions helps society respond effectively to climate challenges.</p>
+</div>
+
+<footer>
+  &copy; 2025 Science, Technology, and Society Project
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+});
+faders.forEach(fade => observer.observe(fade));
+
+function toggleCaption() {
+  const cap = document.getElementById("imgCaption");
+  cap.style.display = cap.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

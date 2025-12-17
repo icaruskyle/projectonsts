@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Green Technology and Climate Solutions</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ecfeff, #f0fdf4);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #065f46, #16a34a);
+  color: #fff;
+  padding: 70px 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+a.back-link {
+  display: inline-block;
+  margin: 25px;
+  color: #16a34a;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  background: linear-gradient(145deg, #ffffff, #f0fdf4);
+  box-shadow: 3px 3px 8px rgba(0,0,0,0.2), -3px -3px 8px rgba(255,255,255,0.7);
+  transition: all 0.3s;
+}
+a.back-link:hover {
+  color: #fff;
+  background: #16a34a;
+  box-shadow: 3px 3px 12px rgba(0,0,0,0.3), -3px -3px 12px rgba(255,255,255,0.5);
+}
+
+.container {
+  max-width: 950px;
+  margin: 50px auto;
+  padding: 35px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+.container img {
+  width: 100%;
+  border-radius: 20px;
+  margin: 25px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.simple-btn {
+  background: #16a34a;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 10px 0;
+}
+.simple-btn:hover {
+  background: #065f46;
+}
+
+.caption {
+  display: none;
+  font-size: 1rem;
+  color: #065f46;
+  background: #ecfdf5;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 10px;
+  text-align: justify;
+}
+
+.container p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #1f2937;
+  text-align: justify; 
+}
+
+.container p strong {
+  color: #16a34a;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #16a34a;
+  margin: 30px 0;
+  opacity: 0.5;
+}
+
+footer {
+  background: rgba(255,255,255,0.15);
+  color: #064e3b;
+  padding: 25px;
+  text-align: center;
+  margin-top: 50px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Green Technology and Climate Solutions</h1>
+</header>
+
+<a href="Dashboard.html" class="back-link">← Back to Homepage</a>
+
+<div class="container">
+  <img src="Solution/Green-Tech-Solutions_.jpg" alt="Renewable Energy" class="fade">
+
+  <button class="simple-btn" onclick="toggleCaption()">Show Description</button>
+
+  <div class="caption" id="imgCaption">
+    This image shows renewable energy solutions like solar panels, wind turbines, and green hydrogen technology to reduce greenhouse gas emissions and combat climate change.
+  </div>
+
+  <p class="fade"><strong>Green technology</strong> helps reduce climate change through renewable energy such as <strong>solar</strong>, <strong>wind</strong>, and <strong>hydropower</strong>.</p>
+
+  <p class="fade">The image illustrates the use of renewable energy sources such as solar panels and wind turbines to generate clean and sustainable power. These technologies harness natural resources like sunlight and wind to produce electricity while reducing greenhouse gas emissions and minimizing environmental impact.</p>
+
+  <p class="fade">The hydrogen (H₂) tank with a leaf symbol represents green hydrogen as an alternative clean energy solution. It highlights how hydrogen produced using renewable energy can support energy storage, reduce reliance on fossil fuels, and contribute to a more sustainable and eco-friendly future.</p>
+
+  <hr class="fade">
+
+  <p class="fade"><strong>Climate education</strong>, strong environmental policies, and <strong>global cooperation</strong> are important solutions to protect the planet and ensure a sustainable future.</p>
+
+  <hr class="fade">
+
+  <p class="fade">Adopting these technologies and solutions worldwide is essential for a sustainable and resilient society.</p>
+</div>
+
+<footer>
+  &copy; 2025 Science, Technology, and Society Project
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+});
+faders.forEach(fade => observer.observe(fade));
+
+function toggleCaption() {
+  const cap = document.getElementById("imgCaption");
+  cap.style.display = cap.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
